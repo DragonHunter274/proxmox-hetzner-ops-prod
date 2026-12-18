@@ -17,7 +17,7 @@ spec:
   values:
     image:
       repository: ghcr.io/glitch-soc/mastodon
-      tag: latest@sha256:81aadcdf5729d0721ad761fe299b23e9ca1f32d7ebdaf3da193e6d0dd2cd1052
+      tag: latest@sha256:d5627dca80dcc0ae2e64dc6cf9ef6fb9e281c9687244f1307d9cd3bce94d87b2
       pullPolicy: IfNotPresent
 
     mastodon:
